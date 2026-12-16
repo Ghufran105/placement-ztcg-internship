@@ -1,0 +1,16 @@
+title = "Gitleaks Security Lab Config"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "generic-bearer-token"
+description = "Detects hardcoded Bearer tokens"
+regex = '''(?i)bearer\s+[a-z0-9\-._~+/]+=*'''
+tags = ["key", "token"]
+
+[[rules]]
+id = "private-pem-key"
+description = "Detects PEM private keys"
+regex = '''-----BEGIN (RSA |EC |DSA |OPENSSH )?PRIVATE KEY-----'''
+tags = ["key", "pem"]
