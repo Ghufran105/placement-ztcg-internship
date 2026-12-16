@@ -1,0 +1,12 @@
+# Block environment variables & secrets
+.env
+.env.*
+*.pem
+*.key
+*secret*
+credentials.json
+
+# Python & OS junk
+__pycache__/
+*.pyc
+.DS_Store
